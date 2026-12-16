@@ -4,7 +4,7 @@ I represent myself as a geek 💻, I love learning new things and share my knowl
 
 ## About me 💬
 
-I am 47 years old, I will be 48 in 284 days 🎉.
+I am 47 years old, I will be 48 in 283 days 🎉.
 
 ## About my knowledge 👨‍🎓
 
